@@ -3,8 +3,8 @@
 Mobile Application Development Lab tasks.
 
 **Student:** Aman Tariq | **Roll No:** 2023-SE-29
-|**Department of Software Engineering, University of Azad Jammu & Kashmir**
-|**Instructor:** Engr. Fahad Nisar
+| **Department of Software Engineering, University of Azad Jammu & Kashmir**
+| **Instructor:** Engr. Fahad Nisar
 
 | Task | Description |
 |------|-------------|
